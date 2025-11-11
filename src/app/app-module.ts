@@ -3,17 +3,31 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { Header } from './components/header/header';
+import { DepartamentosComponent } from './components/departamentos-component/departamentos-component';
+import { provideHttpClient } from '@angular/common/http';
+import { DepartamentosService } from './services/departamentos.service';
+import { CreateComponent } from './components/create-component/create-component';
+import { FormsModule } from '@angular/forms';
+import { DetailsComponent } from './components/details-component/details-component';
 
 @NgModule({
   declarations: [
-    App
+    App,
+    Header,
+    DepartamentosComponent,
+    CreateComponent,
+    DetailsComponent
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    FormsModule
   ],
   providers: [
-    provideBrowserGlobalErrorListeners()
+    provideBrowserGlobalErrorListeners(),
+    provideHttpClient(),
+    DepartamentosService
   ],
   bootstrap: [App]
 })

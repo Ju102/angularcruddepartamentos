@@ -1,0 +1,22 @@
+<div class="container pt-5">
+    <table class="table text-center table-bordered w-50 ms-auto me-auto table-primary table-striped table"
+        *ngIf="departamentos.length != 0">
+        <thead>
+            <tr>
+                <th>Número</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for(depart of departamentos; track depart) {
+            <tr>
+                <td>{{ depart.numero }}</td>
+                <td>
+                    <a class="btn btn-primary" [routerLink]="['/details/',
+                        depart.numero, depart.nombre, depart.localidad]">Detalles</a>
+                </td>
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>
