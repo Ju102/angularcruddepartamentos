@@ -14,8 +14,19 @@ export class DepartamentosComponent implements OnInit {
   constructor(private _service: DepartamentosService) { }
 
   ngOnInit(): void {
+    this.loadDepartamentos();
+  }
+
+  loadDepartamentos(): void {
     this._service.getDepartamentos().subscribe((response) => {
       this.departamentos = response;
+    });
+  }
+
+  deleteDepart(num: number): void {
+    this._service.deleteDepartamentoById(num).subscribe((response) => {
+      console.log(response);
+      this.loadDepartamentos();
     })
   }
 }

@@ -1,0 +1,15 @@
+<div class="container text-white pt-5">
+    <form class="" #editForm="ngForm" class="w-50 ms-auto me-auto rounded-3 border p-5"
+        style="background-color: #004D61;">
+        <h3>Editar Departamento</h3>
+        <label class="form-label">Número: </label>
+        <input class="form-control" type="text" name="cajanumero" #cajanumero disabled />
+        <label class="form-label">Nombre: </label>
+        <input class="form-control" type="text" name="cajanombre" #cajanombre />
+        <label class="form-label">Localidad: </label>
+        <input class="form-control" type="text" name="cajalocalidad" #cajalocalidad />
+        <button class="btn btn-warning mt-3 d-block mx-auto w-25" (click)="actualizarDepartamento()">Editar</button>
+        <a class="btn btn-primary mt-3 d-block mx-auto w-25" [routerLink]="['/']"
+            routerLinkActive="router-link-active">Volver</a>
+    </form>
+</div>

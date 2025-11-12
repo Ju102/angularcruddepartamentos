@@ -12,8 +12,11 @@
             <tr>
                 <td>{{ depart.numero }}</td>
                 <td>
-                    <a class="btn btn-primary" [routerLink]="['/details/',
+                    <a class="btn btn-warning me-2" [routerLink]="['/edit/',
+                        depart.numero]">Editar</a>
+                    <a class="btn btn-dark ms-2" [routerLink]="['/details/',
                         depart.numero, depart.nombre, depart.localidad]">Detalles</a>
+                    <button class="btn btn-danger ms-2" (click)="deleteDepart(depart.numero)">Eliminar</button>
                 </td>
             </tr>
             }

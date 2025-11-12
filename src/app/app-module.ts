@@ -10,6 +10,7 @@ import { DepartamentosService } from './services/departamentos.service';
 import { CreateComponent } from './components/create-component/create-component';
 import { FormsModule } from '@angular/forms';
 import { DetailsComponent } from './components/details-component/details-component';
+import { EditComponent } from './components/edit-component/edit-component';
 
 @NgModule({
   declarations: [
@@ -17,7 +18,8 @@ import { DetailsComponent } from './components/details-component/details-compone
     Header,
     DepartamentosComponent,
     CreateComponent,
-    DetailsComponent
+    DetailsComponent,
+    EditComponent
   ],
   imports: [
     BrowserModule,

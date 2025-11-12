@@ -1,3 +1,21 @@
-<div>
-    <h3>Detalles</h3>
+<div class="container pt-5 text-white text-center">
+    <h2 class="mb-5">Detalles</h2>
+    <table class="table text-center table-bordered w-50 ms-auto me-auto table-primary table-striped table"
+        *ngIf="departamento">
+        <thead>
+            <tr>
+                <th>Numero</th>
+                <td>Nombre</td>
+                <td>Localidad</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{{departamento.numero}}</td>
+                <td>{{departamento.nombre}}</td>
+                <td>{{departamento.localidad}}</td>
+            </tr>
+        </tbody>
+    </table>
+    <a class="btn btn-primary mt-2" [routerLink]="['/']" routerLinkActive="router-link-active">Volver</a>
 </div>
